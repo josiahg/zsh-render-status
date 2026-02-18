@@ -10,6 +10,10 @@ A zsh plugin that shows [Render](https://render.com) deploy status in your promp
 ~/projects/not-on-render %                # nothing shown
 ```
 
+## Claude Code integration
+
+If you use [Claude Code](https://docs.anthropic.com/en/docs/claude-code), you can also see Render deploy status in the Claude Code status line. After installing this plugin, run `/statusline` inside Claude Code to configure it.
+
 ## How it works
 
 - If the current directory has a `render.yaml`, services are matched by name from the blueprint
