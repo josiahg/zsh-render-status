@@ -12,7 +12,7 @@ A zsh plugin that shows [Render](https://render.com) deploy status in your promp
 
 ## How it works
 
-- If the current directory has a `render.yaml`, services are matched by name from the blueprint (including [Render Workflows](https://docs.render.com/workflows) via `render ea`)
+- If the current directory has a `render.yaml`, services are matched by name from the blueprint
 - Otherwise, if it's a git repo, the origin remote URL is matched against your Render services
 - Status is fetched **asynchronously** in the background — your prompt is never blocked
 - Results are cached and auto-refreshed every 30 seconds, even without typing a new command
@@ -128,10 +128,7 @@ render: partial [my-app: live, my-worker: not released] ~/projects/my-app %
 
 ### With `render.yaml`
 
-Service names are read from the `services:` section of your `render.yaml` / `render.yml`. Each name is looked up in Render:
-
-1. As a regular service (web, worker, static site, etc.) — deploy status is checked via `render deploys list`
-2. As a workflow — version status is checked via `render ea versions list`
+Service names are read from the `services:` section of your `render.yaml` / `render.yml`. Each name is looked up in Render deploy status is checked via `render deploys list`
 
 ### Without `render.yaml`
 
